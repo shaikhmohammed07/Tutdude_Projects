@@ -1,0 +1,123 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 130px;
+}
+.username{
+    border-radius: 20px;
+    color: #06a8ff;
+    background-color:#06a8ff6c;
+    font-weight: bold;
+    border: none;
+    height: 50px;
+    width: 110px;
+}
+.mainNav{
+    display: flex;
+    gap: 30px;
+    list-style:none;
+    
+}
+.mainNav a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.621);
+}
+
+
+/* All perfect above */
+.main{
+    display: flex;
+}
+.leftMain{
+   flex: 1;
+   padding-left: 70px;
+   margin-top: 100px; 
+}
+.rightMain{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 110px; 
+}
+
+.mainHead{
+    font-size: 46px;
+    color: #4B5B67;
+
+}
+.desp{
+    font-size: 24px;
+    color: #4B5B67;
+}
+.book{
+    border-radius: 20px;
+    color: #ffffff;
+    background-color:#06a8ff;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    height: 60px;
+    width: 280px;
+}
+.mainImg{
+    width:400px;
+}
+
+@media (max-width: 1024px) {
+    .mainHead{
+        font-size: 33px;
+    }
+
+    .desp{
+        font-size: 21px;
+    }
+    .mainImg{
+        width: 350px;
+    }
+
+}
+@media (max-width:576px){
+    .mainNav{
+        display: none;
+    }
+    .logo{
+        width: 100px;
+    }
+    .username{
+        width: 90px;
+        height: 45px;
+        font-size: 12px;
+    }
+    .leftMain{
+        margin-top: 0;
+        padding-left: 5px;
+    }
+    .main{
+        flex-direction: column;
+    }
+    .mainHead{
+        font-size: 30px;
+    }
+    .desp{
+        font-size: 16px;
+    }
+    .book{
+        width: 220px;
+        height: 50px;
+        font-size: 14px;
+    }
+    .rightMain{
+        margin-top: 10px;
+    }
+    .mainImg{
+        width: 270px;
+    }
+}
